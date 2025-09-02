@@ -24,3 +24,4 @@ Python Data Science Handbook: Essential Tools for Working with Data (by Jake Van
  - [r/learnpython](https://www.reddit.com/r/learnpython/) - Reddit community for Python learners
  - [Making data mean more through storytelling | Ben Wellington | TEDxBroadway](https://www.youtube.com/watch?v=6xsvGYIxJok)
  - [Exercism - Python practice](https://exercism.org/tracks/python)
+# comp3122
